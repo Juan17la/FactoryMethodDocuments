@@ -12,7 +12,7 @@ public class MainWindow extends JFrame {
 
     // Builds the main window, wires the two panels together through the shared document store
     public MainWindow() {
-        setTitle("Document Processing System  -  Factory Method Pattern");
+        setTitle("TiredDocs - I'm too tired to think on a better name, teacber, sorry. I hope this name doesn't makes you mad. At this moment of my life I'm just doing whatever");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setSize(960, 720);
         setMinimumSize(new Dimension(820, 620));

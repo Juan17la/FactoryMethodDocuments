@@ -122,28 +122,28 @@ public class CreateDocumentPanel extends JPanel {
         colNit        = new JTextField(12);
         colResolucion = new JTextField(12);
         colFecha      = new JTextField(10);
-        return makeRow("NIT Empresa:", colNit, "Res. DIAN:", colResolucion, "Fecha AutorizaciÃ³n:", colFecha);
+        return makeRow("Company NIT:", colNit, "DIAN Resolution:", colResolucion, "Auth. Date:", colFecha);
     }
 
     private JPanel buildMexicoCard() {
         mexRfc     = new JTextField(12);
         mexUuid    = new JTextField(14);
         mexRegimen = new JTextField(12);
-        return makeRow("RFC Empresa:", mexRfc, "UUID Fiscal:", mexUuid, "RÃ©gimen Fiscal:", mexRegimen);
+        return makeRow("Company RFC:", mexRfc, "Fiscal UUID:", mexUuid, "Fiscal Regime:", mexRegimen);
     }
 
     private JPanel buildArgentinaCard() {
         argCuit  = new JTextField(12);
         argTipo  = new JTextField(10);
         argPunto = new JTextField(6);
-        return makeRow("CUIT Empresa:", argCuit, "Tipo Comp. AFIP:", argTipo, "Punto de Venta:", argPunto);
+        return makeRow("Company CUIT:", argCuit, "AFIP Voucher Type:", argTipo, "Sale Point:", argPunto);
     }
 
     private JPanel buildChileCard() {
         chiRut    = new JTextField(12);
         chiFolio  = new JTextField(10);
         chiCodigo = new JTextField(10);
-        return makeRow("RUT Empresa:", chiRut, "Folio SII:", chiFolio, "CÃ³d. AutorizaciÃ³n:", chiCodigo);
+        return makeRow("Company RUT:", chiRut, "SII Folio:", chiFolio, "Auth. Code:", chiCodigo);
     }
 
     // --- Document type card builders ---
